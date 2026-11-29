@@ -48,6 +48,11 @@ export const LOCATIONS: Location[] = [
     body:['Every MarblePro service is available in Dibba: marble and floor polishing, marble floor restoration, terrazzo, granite and quartz polishing, Corian and kitchen top polishing, and yellow stain removal.','We confirm your visit time when you contact us, based on our schedule.'],
     areas:['Dibba Al-Fujairah','Dibba Al-Hisn','Dibba Port','Al Aqah'],
     stats:[{l:'Response time',v:'Within 30 min'},{l:'Site inspection',v:'Free'},{l:'Specialty',v:'Coastal homes'},{l:'Top service',v:'Marble polishing'},{l:'Starting price',v:'From AED 40 / m²'}]},
+  { slug:'al-wasl', name:'Al Wasl', ar:'الوصل', h1:'Marble Polishing in Al Wasl, Dubai — Villas & Townhouses', eyebrow:'Dubai Area — Al Wasl',
+    intro:'Marble polishing in Al Wasl, Dubai, for villas and townhouses. Floors and stairs polished at your home. The site inspection and quote are free.',
+    body:['Al Wasl is a residential part of Dubai with many villas and townhouses. Many of them have marble floors in the living areas and marble stairs between floors. Over the years, sand, foot traffic and cleaning products leave the stone dull and scratched.','Every MarblePro service is available in Al Wasl: marble and floor polishing, stairs polishing, crystallization and sealing, scratch and crack repair, grout and joint repair, and yellow stain removal. All work is done at your home. Our office is in Muwaileh Commercial, Sharjah, and our team works across Dubai and the rest of the UAE.'],
+    areas:['Al Wasl','Jumeirah','Downtown','Business Bay'],
+    stats:[{l:'Response time',v:'Within 30 min'},{l:'Site inspection',v:'Free'},{l:'Visit time',v:'Agreed with you'},{l:'Top service',v:'Marble floors & stairs'},{l:'Where we work',v:'At your home'}]},
 ];
 
 export function getLocation(slug: string): Location | undefined {

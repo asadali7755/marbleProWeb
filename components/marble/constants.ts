@@ -35,6 +35,7 @@ export const CITY_IMG: Record<string, string> = {
   "umm-al-quwain":   "/images/projects/polished-marble-floor-dubai-8.webp",
   "fujairah":        "/images/projects/polished-marble-floor-dubai-9.webp",
   "dibba":           "/images/locations/dibba-government-building-uae.webp",
+  "al-wasl":         "/images/projects/polished-marble-floor-dubai-3.webp",
 };
 
 export const CITY_GRAD: Record<string, string> = {
@@ -46,6 +47,7 @@ export const CITY_GRAD: Record<string, string> = {
   "umm-al-quwain":   "linear-gradient(135deg, #1c3a4b 0%, #3a556b 50%, #5b768e 100%)",
   "fujairah":        "linear-gradient(135deg, #3a1c1c 0%, #553a3a 50%, #745b5b 100%)",
   "dibba":           "linear-gradient(135deg, #1c3a2f 0%, #3a5c4e 50%, #5b8072 100%)",
+  "al-wasl":         "linear-gradient(135deg, #1c2c4b 0%, #34506b 50%, #5b7a8e 100%)",
 };
 
 export interface Service {

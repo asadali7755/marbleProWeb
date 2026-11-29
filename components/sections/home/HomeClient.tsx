@@ -507,6 +507,9 @@ function Coverage() {
             <Link href="/locations" style={{ display: 'block', marginTop: 18, fontFamily: 'var(--grot)', fontSize: 12, fontWeight: 700, letterSpacing: '0.12em', textTransform: 'uppercase', color: 'var(--ink)' }}>
               View all locations →
             </Link>
+            <Link href="/locations/al-wasl" style={{ display: 'block', marginTop: 10, fontFamily: 'var(--grot)', fontSize: 12, fontWeight: 700, letterSpacing: '0.12em', textTransform: 'uppercase', color: 'var(--ink)' }}>
+              Marble polishing in Al Wasl, Dubai →
+            </Link>
           </p>
         </div>
         <CityCards />

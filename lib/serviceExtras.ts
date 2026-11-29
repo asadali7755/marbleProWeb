@@ -532,6 +532,7 @@ export const SERVICE_EXTRAS: Record<string, ExtraSection[]> = {
       links: [
         { label: 'Commercial floor polishing', href: '/services/commercial-floor-polishing-dubai' },
         { label: 'Floor polishing Dubai', href: '/services/floor-polishing-dubai' },
+        { label: 'Marble polishing in Al Wasl', href: '/locations/al-wasl' },
       ],
     },
     {
@@ -1523,6 +1524,57 @@ export const SERVICE_EXTRAS: Record<string, ExtraSection[]> = {
         { t: 'Can you work while we are away?', d: 'Yes, if someone can give our team access. Agree this with us when you book.' },
         { t: 'Do you cover Al Aqah?', d: 'Yes. Share your location and we will confirm the time.' },
         { t: 'How can I reduce sand damage?', d: 'Use mats at every door and sweep often. Sand scratches marble under shoes.' },
+      ],
+    },
+  ],
+  'location-al-wasl': [
+    {
+      eyebrow: 'Al Wasl homes',
+      h2: 'Marble care for Al Wasl villas and townhouses',
+      body: [
+        'Villas and townhouses in Al Wasl often have large marble floors on the ground floor. The main walkways lose their shine first: the entrance, the hallway and the path to the kitchen. Sand from outside acts like sandpaper under shoes.',
+        'We look at the whole floor, not only the worn parts. Then we polish the stone so the walkways and the edges of the room match again.',
+      ],
+      links: [
+        { label: 'Marble polishing Dubai', href: '/services/marble-polishing-dubai' },
+        { label: 'Floor polishing Dubai', href: '/services/floor-polishing-dubai' },
+      ],
+    },
+    {
+      eyebrow: 'Floors and stairs',
+      h2: 'Marble floors and stairs in Al Wasl',
+      items: [
+        { t: 'Marble floors', d: 'We grind, hone and polish dull or scratched floors, then seal them.' },
+        { t: 'Marble stairs', d: 'We polish treads, risers and landings, and repair chipped edges.' },
+        { t: 'Joints and grout', d: 'We clean and repair worn joints so the floor looks even.' },
+        { t: 'Stains and etch marks', d: 'We treat yellowing and dull rings on pale marble.' },
+      ],
+      links: [
+        { label: 'Marble stairs polishing', href: '/services/marble-stairs-polishing-dubai' },
+        { label: 'Grout and joint repair', href: '/services/grout-joint-repair-dubai' },
+        { label: 'Yellow stain removal', href: '/services/yellow-stain-removing' },
+      ],
+    },
+    {
+      eyebrow: 'What a visit looks like',
+      h2: 'How a visit to your Al Wasl home works',
+      numbered: true,
+      items: [
+        { t: 'Message us', d: 'Call or WhatsApp us with a photo of the floor. We reply within 30 minutes.' },
+        { t: 'Agree a time', d: 'We give you a visit time based on our schedule.' },
+        { t: 'Free site inspection', d: 'We check the stone, measure the area and give you a quote. There is no charge for this.' },
+        { t: 'Work at your home', d: 'We move furniture where needed, cover walls and doors, and work room by room.' },
+        { t: 'Handover', d: 'We check the floor with you and explain how to clean it.' },
+      ],
+    },
+    {
+      eyebrow: 'Questions',
+      h2: 'Questions from Al Wasl customers',
+      items: [
+        { t: 'Do you come to Al Wasl?', d: 'Yes. Share your location and we will agree a visit time with you.' },
+        { t: 'Is the site inspection free?', d: 'Yes. We inspect the floor and give you a quote at no cost.' },
+        { t: 'Can we stay at home during the work?', d: 'Yes. We work one area at a time, so the rest of the house stays in use.' },
+        { t: 'Can I clean marble with vinegar or lemon?', d: 'No. Vinegar, lemon and other acids etch marble and leave dull marks. Use a pH-neutral stone cleaner.' },
       ],
     },
   ],
