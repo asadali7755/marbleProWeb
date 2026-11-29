@@ -1,6 +1,7 @@
 import type { Metadata } from "next";
 import { Fraunces, Inter, Archivo, JetBrains_Mono } from "next/font/google";
 import "./globals.css";
+import Script from "next/script";
 import Providers from "@/components/marble/Providers";
 import DeferredGTM from "@/components/marble/DeferredGTM";
 import { GOOGLE_RATING, GOOGLE_REVIEW_COUNT } from "@/components/marble/constants";
@@ -166,6 +167,14 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
       </head>
       <body data-theme="default">
         <DeferredGTM />
+        {/* Metricool web analytics. lazyOnload: loads after the page is idle so it does not slow it down. */}
+        <Script
+          id="metricool-tracker"
+          strategy="lazyOnload"
+          dangerouslySetInnerHTML={{
+            __html: `function loadScript(a){var b=document.getElementsByTagName("head")[0],c=document.createElement("script");c.type="text/javascript",c.src="https://tracker.metricool.com/resources/be.js",c.onreadystatechange=a,c.onload=a,b.appendChild(c)}loadScript(function(){beTracker.t({hash:"b78f879653a4d0c7d6034b29f5d911b0"})});`,
+          }}
+        />
         <Providers>{children}</Providers>
       </body>
     </html>
