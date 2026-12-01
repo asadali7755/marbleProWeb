@@ -10,4 +10,5 @@ export const PAGE_UPDATES: Record<string, string> = {
   '/': '2026-11-29',
   '/locations/al-wasl': '2026-11-29',
   '/locations/dubai': '2026-11-29',
+  '/services/crystallization-sealing': '2026-12-01',
 };

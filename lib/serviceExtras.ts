@@ -318,12 +318,40 @@ export const SERVICE_EXTRAS: Record<string, ExtraSection[]> = {
       ],
     },
     {
+      eyebrow: 'Sealers',
+      h2: 'Marble, granite and stone sealers: impregnating vs topical',
+      body: [
+        'There are two main kinds of stone sealer. An impregnating sealer (also called a penetrating sealer) soaks into the pores of the stone and blocks them from the inside. It does not change the look of the floor, and the stone can still let moisture out. A topical sealer forms a film on top of the stone. It can add shine at first, but it scratches, wears off in walking paths and can trap moisture under it.',
+        'For marble, granite, limestone and travertine floors in Dubai homes, we use impregnating sealers in most cases. They suit the stone, they do not peel, and they can be topped up later without stripping the floor.',
+      ],
+      items: [
+        { t: 'Marble and limestone', d: 'Soft and porous, so they take sealer well. Sealing helps with oil and water stains. It does not stop etching from acids such as juice or vinegar.' },
+        { t: 'Granite', d: 'Denser, but many granites still absorb oil. Light granites usually need sealing. Some dark granites are so dense that sealer does not soak in.' },
+        { t: 'Travertine and onyx', d: 'Travertine has open holes that are filled before sealing. Onyx is delicate and gets a gentle sealer chosen after we see it.' },
+      ],
+    },
+    {
+      eyebrow: 'Resealing',
+      h2: 'How often should stone be resealed?',
+      body: [
+        'There is no single answer. It depends on the stone, how porous it is, how busy the area is and how the floor is cleaned. Kitchens and bathrooms usually need resealing sooner than a bedroom floor.',
+        'A simple home test helps. Put a few drops of water on the stone and wait a few minutes. If the spot turns darker, water is soaking in and the stone is ready for resealing. If the water stays in beads on top, the sealer is still working.',
+        'Cleaning products matter too. Strong or acidic cleaners wear sealer down faster and etch marble, so use a pH-neutral stone cleaner and avoid lemon, vinegar and bleach.',
+      ],
+      links: [
+        { label: 'Marble cleaning', href: '/services/marble-cleaning-dubai' },
+        { label: 'Granite polishing', href: '/services/granite-polishing' },
+      ],
+    },
+    {
       eyebrow: 'Questions',
       h2: 'Crystallization and sealing questions',
       items: [
         { t: 'Do marble sealers stop all stains?', d: 'No sealer makes stone stain-proof. Sealers slow liquids down, so spills should still be wiped up quickly.' },
         { t: 'Do you sell sealers?', d: 'We apply sealers as a service. Our team chooses the product to suit your stone.' },
         { t: 'Does it work on granite?', d: 'Granite is usually sealed. We check your stone first and recommend the right treatment.' },
+        { t: 'Can I seal over an old sealer or wax?', d: 'Not always. A new impregnating sealer cannot soak in through wax or a topical film, so old coatings are usually stripped first. We check this at the free site inspection.' },
+        { t: 'Do granite sealers work the same as marble sealers?', d: 'The method is the same, but the result differs. Granite is denser, so it takes less sealer and some dark granites need none. Marble takes sealer well but can still etch from acids.' },
         { t: 'Do you offer this in Abu Dhabi?', d: 'Yes. We work across Abu Dhabi and the other emirates.' },
       ],
       links: [{ label: 'Marble polishing in Abu Dhabi', href: '/locations/abu-dhabi' }],
