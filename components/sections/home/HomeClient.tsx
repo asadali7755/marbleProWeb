@@ -458,6 +458,9 @@ function Process() {
                 <div><h3>{s.h}</h3><p>{s.p}</p></div>
               </div>
             ))}
+            <Link href="/services/marble-polishing-dubai" style={{ display: 'inline-block', marginTop: 24, fontFamily: 'var(--grot)', fontSize: 12, fontWeight: 700, letterSpacing: '0.12em', textTransform: 'uppercase', color: 'var(--paper)', textDecoration: 'underline', textUnderlineOffset: 4 }}>
+              How marble floor polishing works →
+            </Link>
           </div>
         </div>
       </div>

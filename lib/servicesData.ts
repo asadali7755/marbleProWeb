@@ -10,12 +10,12 @@ export interface ServiceDetail {
 }
 
 export const SERVICE_DETAIL: ServiceDetail[] = [
-  { num:'01', slug:'marble-polishing-dubai', name:'Marble Polishing Dubai', h2:'Marble Polishing in Dubai & UAE', kw:'marble polishing dubai · marble floor polishing', hue:32, vein:0.22,
-    seoTitle:'Marble Polishing Dubai | Free Site Visit | MarblePro',
-    seoDescription:'Marble polishing in Dubai for villas, apartments and offices. Free site visit, fixed-price quote and a 1-month written guarantee. Call 054 556 77 99.',
-    intro:'Heavy foot traffic and desert sand slowly dull marble floors in Dubai homes and offices. Our marble polishing in Dubai uses a multi-stage diamond process to bring back a high-gloss finish on floors, walls and stairs in villas, apartments and commercial buildings.',
-    body:['MarblePro polishes Italian Carrara, Botticino, Crema Marfil and locally-sourced natural stone across Dubai and the UAE. Our technicians grind, hone and polish with successive diamond pads from 50 to 3000 grit — then lock the result in with Italian diamond crystallization for a finish that lasts for years.','Whether you need marble floor polishing for an apartment or full marble polishing and crystallization for a villa, we inspect on site for free and give a transparent fixed-price quote.'],
-    feat:[{t:'Diamond grinding 50–3000 grit',d:'Lippage flattened, scratches erased, mirror-like gloss restored.'},{t:'Italian crystallization seal',d:'Mirror finish chemically bonded into the stone, not just waxed on top.'},{t:'Dust-free wet process',d:"We never leave your villa or office covered in marble dust."},{t:'Clear timing',d:'We confirm how long your floor will take after the free inspection.'}]},
+  { num:'01', slug:'marble-polishing-dubai', name:'Marble Polishing Dubai', h2:'Marble Polishing in Dubai: How the Process Works', kw:'marble polishing dubai · marble floor polishing process · marble grinding honing polishing', hue:32, vein:0.22,
+    seoTitle:'Marble Polishing Dubai: The Process, Step by Step | MarblePro',
+    seoDescription:'How marble floor polishing works in Dubai: grinding, honing, polishing and crystallization, and what decides how long a floor takes. Free site inspection.',
+    intro:'Marble polishing is a set of steps, not one quick buff. This page explains how we polish a marble floor in Dubai: grinding, honing, polishing and crystallization, what each step does, and what decides how long your floor will take.',
+    body:['The shine on marble comes from the stone itself. Each step uses finer diamond pads than the one before, so the surface gets smoother until it reflects light evenly again. Not every floor needs every step. A floor with uneven tiles starts with grinding. A floor that is only dull may start with honing.','All work happens at your property. We look at the floor first at a free site inspection, tell you which steps your stone needs, and then give you a quote for that scope.'],
+    feat:[{t:'Grinding',d:'Flattens uneven tile edges and removes deep scratches.'},{t:'Honing',d:'Removes the marks left by grinding, plus fine scratches and dull paths.'},{t:'Polishing',d:'Finer pads bring back the gloss and the colour of the stone.'},{t:'Crystallization',d:'Hardens the top layer for a deeper shine on busy floors.'}]},
   { num:'02', slug:'marble-floor-restoration', name:'Marble Floor Restoration Services', h2:'Marble Floor Restoration Services Dubai', kw:'floor restoration services · marble floor restoration services', hue:28, vein:0.20,
     seoTitle:'Marble Restoration Dubai | Floor Repair | MarblePro',
     seoDescription:'Marble floor restoration in Dubai for cracks, deep scratches, etching and uneven tiles. Free site visit and a fixed-price quote. Call 054 556 77 99.',

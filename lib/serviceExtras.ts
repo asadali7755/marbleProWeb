@@ -20,7 +20,7 @@ export const SERVICE_EXTRAS: Record<string, ExtraSection[]> = {
       h2: 'Marble polishing in Dubai: what the job involves',
       body: [
         'Marble polishing is not cleaning, and it is not a coat of wax. The shine on marble comes from the stone itself, so a polishing crew works the surface with diamond abrasives, moving from coarse to fine, until it reflects light evenly again. A wax or topical coating only sits on top and wears away with foot traffic. Polishing changes the surface of the stone.',
-        'That matters in Dubai because fine desert sand gets carried indoors on shoes and works like sandpaper on the floor. Add hard water marks and everyday spills, and even good marble turns dull within a few years. Professional marble polishing services in Dubai bring back the original depth and colour of the stone without replacing a single tile.',
+        'That matters in Dubai because fine desert sand gets carried indoors on shoes and works like sandpaper on the floor. Add hard water marks and everyday spills, and even good marble turns dull over time. Marble polishing brings back the original depth and colour of the stone without replacing a single tile.',
       ],
     },
     {
@@ -43,15 +43,52 @@ export const SERVICE_EXTRAS: Record<string, ExtraSection[]> = {
     },
     {
       eyebrow: 'Our process',
-      h2: 'How our marble floor polishing works, step by step',
+      h2: 'How marble floor polishing works, step by step',
       numbered: true,
       items: [
-        { t: 'Free site visit', d: 'We check the stone type, the damage and the area, then give you a fixed-price quote for that scope.' },
-        { t: 'Grinding where needed', d: 'Weighted diamond grinding flattens uneven tiles. Floors without lippage can skip this stage.' },
-        { t: 'Honing', d: 'Medium-grit diamond pads remove scratches and traffic paths. We work wet, so no marble dust settles on your home.' },
-        { t: 'Polishing', d: 'Finer pads, up to 3000 grit, bring out the clarity and colour of the stone.' },
-        { t: 'Italian crystallization', d: 'A crystallization treatment hardens the surface and gives a mirror finish that stands up to foot traffic.' },
-        { t: 'Sealing and walk-through', d: 'A breathable sealer helps protect against spills. We then check the finish with you before we leave.' },
+        { t: 'Free site inspection', d: 'We check the stone type, the damage and the size of the area. Then we tell you which of the steps below your floor needs, and give you a quote.' },
+        { t: 'Preparing the room', d: 'Furniture is moved off the floor, and skirting, walls and doors next to the floor are covered so water and slurry stay where we are working.' },
+        { t: 'Grinding (only if needed)', d: 'Coarse diamond pads cut the surface flat. This removes lippage, where one tile sits higher than the next, and deep scratches. Floors that are already flat skip this step.' },
+        { t: 'Honing', d: 'Medium diamond pads remove the marks left by grinding, along with fine scratches, etch marks and dull walking paths. After honing, the floor is smooth and even, with a soft matt look.' },
+        { t: 'Polishing', d: 'Finer and finer pads close up the surface until it reflects light. This is where the gloss, the colour and the veining of the marble come back.' },
+        { t: 'Crystallization', d: 'A crystallization treatment is buffed into the top layer. It hardens the surface and deepens the shine, which helps on busy floors like hallways and lobbies.' },
+        { t: 'Sealing, clean-up and walk-through', d: 'A breathable sealer is added where the stone needs it. We clean the area, then check the finish with you before we leave.' },
+      ],
+    },
+    {
+      eyebrow: 'The difference',
+      h2: 'Grinding, honing and polishing: what is the difference?',
+      body: [
+        'All three steps use diamond pads on a floor machine. The difference is how coarse the pads are and what they remove. Grinding is the coarsest. It takes off a thin layer of stone to make the floor flat. Honing is in the middle. It takes away scratches and leaves a smooth matt surface. Polishing is the finest. It does not remove damage. It brings out the shine on a surface that is already smooth.',
+        'This is why polishing alone cannot fix a scratched or uneven floor. If the earlier steps are skipped, the gloss comes back but the scratches and tile edges still show through it.',
+      ],
+      links: [
+        { label: 'Marble grinding', href: '/services/marble-grinding-dubai' },
+        { label: 'Polishing vs crystallization explained', href: '/blog/marble-polishing-vs-crystallization' },
+      ],
+    },
+    {
+      eyebrow: 'Timing',
+      h2: 'How long does it take to polish a marble floor?',
+      body: [
+        'It depends on the floor, so we give you a time after the free site inspection, not before. A small room that only needs honing and polishing is a much shorter job than a large villa floor that needs grinding first.',
+      ],
+      items: [
+        { t: 'Size of the area', d: 'More floor means more passes with each set of pads.' },
+        { t: 'Starting condition', d: 'Deep scratches, lippage, etch marks and cracks add steps before polishing can start.' },
+        { t: 'The stone', d: 'Soft and veined marbles need a gentler, slower sequence than a dense stone.' },
+        { t: 'Furniture and access', d: 'Rooms that are empty, or can be cleared one at a time, are quicker to work in.' },
+        { t: 'Stairs and edges', d: 'Steps, skirting lines and corners are worked by hand and take longer than open floor.' },
+      ],
+    },
+    {
+      eyebrow: 'On the day',
+      h2: 'What to expect while we polish your floor',
+      items: [
+        { t: 'You can stay at home', d: 'We work wet, so marble dust does not spread through the house. We can work one room at a time.' },
+        { t: 'Some noise', d: 'Floor machines make a steady noise, similar to a large vacuum cleaner.' },
+        { t: 'After the job', d: 'We tell you when you can walk on the floor and put furniture back. Use felt pads under furniture legs so they do not scratch the new finish.' },
+        { t: 'Cleaning afterwards', d: 'Use a pH-neutral stone cleaner. Avoid lemon, vinegar and other acidic cleaners, because acids etch marble.' },
       ],
     },
     {
@@ -59,11 +96,10 @@ export const SERVICE_EXTRAS: Record<string, ExtraSection[]> = {
       h2: 'Polished, honed or crystallized: which finish do you need?',
       items: [
         { t: 'High-gloss polish', d: 'A mirror-like finish for living rooms, lobbies and showrooms where the stone is the main feature.' },
-        { t: 'Honed finish', d: 'A smooth satin look that hides scratches better and can suit busy kitchens and hallways.' },
+        { t: 'Honed finish', d: 'The process stops after honing. This smooth satin look hides scratches better and can suit busy kitchens and hallways.' },
         { t: 'Crystallization', d: 'Added after polishing to give a harder surface, which suits high-traffic floors and commercial spaces.' },
       ],
       links: [
-        { label: 'Polishing vs crystallization explained', href: '/blog/marble-polishing-vs-crystallization' },
         { label: 'Crystallization and sealing', href: '/services/crystallization-sealing' },
       ],
     },
@@ -71,7 +107,7 @@ export const SERVICE_EXTRAS: Record<string, ExtraSection[]> = {
       eyebrow: 'Stone types',
       h2: 'Marble and natural stone we polish',
       body: [
-        'Every stone behaves differently, so we choose the pads and treatment after seeing yours. We work on Italian Carrara and Botticino, Crema Marfil, Calacatta, Emperador, onyx, travertine and locally sourced natural stone. Soft or veined marbles need a gentler sequence than a dense stone, and dark marbles show every mark, so the final grits matter more.',
+        'Every stone behaves differently, so we choose the pads and treatment after seeing yours. We work on Carrara, Botticino, Crema Marfil, Calacatta, Emperador, onyx, travertine and limestone. Soft or veined marbles need a gentler sequence than a dense stone, and dark marbles show every mark, so the final polishing steps matter more.',
       ],
       links: [
         { label: 'Crema Marfil polishing', href: '/services/crema-marfil-polishing-dubai' },
@@ -85,19 +121,19 @@ export const SERVICE_EXTRAS: Record<string, ExtraSection[]> = {
       ],
     },
     {
-      eyebrow: 'Pricing',
-      h2: 'How marble polishing is priced in Dubai',
+      eyebrow: 'Quote',
+      h2: 'How a marble polishing quote works',
       body: [
-        'Marble polishing in Dubai is priced by area, in square metres or square feet, and the rate depends on the job. The main factors are the area size, the condition of the stone, the finish you want and how much access the crew has. A small etched bathroom and a large villa floor in good condition are very different jobs, so we do not quote one flat rate for everything. Prices start from AED 70 per square metre in Dubai and Abu Dhabi, and from AED 40 per square metre in Sharjah, Ajman, Ras Al Khaimah, Umm Al Quwain and Fujairah.',
-        'The site visit is free and there is no obligation. You get a fixed price for the agreed scope, with no hidden charges. For a rough idea first, send a photo of the floor on WhatsApp.',
+        'Every floor is different, so we do not quote one flat rate for everything. The quote depends on the size of the area, the condition of the stone, which steps it needs and the finish you want.',
+        'The site inspection and the quote are free. For a first look, send a photo of the floor on WhatsApp. We reply within 30 minutes, and the visit time depends on our schedule.',
       ],
-      links: [{ label: 'Full guide: marble polishing cost in Dubai', href: '/blog/marble-polishing-cost-dubai' }],
+      links: [{ label: 'Guide: marble polishing cost in Dubai', href: '/blog/marble-polishing-cost-dubai' }],
     },
     {
       eyebrow: 'Dubai coverage',
-      h2: 'A marble polishing company for Dubai homes and businesses',
+      h2: 'Marble polishing for Dubai homes and businesses',
       body: [
-        'We polish marble in villas, apartments, offices, hotels and showrooms across Dubai, including Palm Jumeirah, Emirates Hills, Downtown, DIFC, Dubai Marina, JBR, Business Bay, Al Barsha, Jumeirah, Mirdif, Arabian Ranches and Damac Hills. We are available 24 hours, 7 days a week, so offices and shops can book work outside business hours.',
+        'We polish marble in villas, apartments, offices, hotels and showrooms across Dubai, including Palm Jumeirah, Emirates Hills, Downtown, DIFC, Dubai Marina, JBR, Business Bay, Al Barsha, Jumeirah, Mirdif, Arabian Ranches and Damac Hills. Our office is in Muwaileh Commercial, Sharjah, and the team works across the UAE.',
       ],
       links: [
         { label: 'Marble polishing company in Dubai', href: '/locations/dubai' },
@@ -106,14 +142,15 @@ export const SERVICE_EXTRAS: Record<string, ExtraSection[]> = {
     },
     {
       eyebrow: 'Questions',
-      h2: 'Marble polishing questions from Dubai customers',
+      h2: 'Marble polishing process questions',
       items: [
-        { t: 'Can I stay at home during the work?', d: 'Yes. We use a dust-free wet process, so your home or office stays liveable while we work.' },
-        { t: 'Will polishing remove every stain?', d: 'Surface marks usually come out with polishing. Deep stains and yellowing need their own treatment, which we confirm at the site visit.' },
+        { t: 'Does every floor need grinding?', d: 'No. Grinding is only for uneven tiles and deep scratches. A flat floor that is just dull usually starts at honing.' },
+        { t: 'Can I stay at home during the work?', d: 'Yes. We use a wet process, so your home or office stays liveable while we work.' },
+        { t: 'Will polishing remove every stain?', d: 'Surface marks usually come out during honing and polishing. Deep stains and yellowing need their own treatment, which we confirm at the site visit.' },
         { t: 'Can you polish just one room?', d: 'Yes. We quote for the area you need. If it joins other rooms, we will show you how the finish will meet the rest of the floor.' },
-        { t: 'Is the work guaranteed?', d: 'Yes. Our work comes with a 1-month written guarantee.' },
-        { t: 'How do I keep the shine afterwards?', d: 'Use a pH-neutral cleaner, wipe up acidic spills quickly and put mats at the entrances to catch sand.' },
-        { t: 'Can I polish marble myself with polishing powder or a rented machine?', d: 'Polishing powder or paste can lift light dullness on a small area, such as a table top. On a floor, a rented buffing machine without the right diamond pads often leaves swirl marks or an uneven shine, and it cannot remove scratches or etching. For a whole floor, professional marble polishing gives an even result.' },
+        { t: 'Is crystallization the same as polishing?', d: 'No. Polishing brings out the shine with diamond pads. Crystallization comes after it and hardens the top layer of the stone.' },
+        { t: 'How do I keep the shine afterwards?', d: 'Use a pH-neutral cleaner, wipe up spills quickly and put mats at the entrances to catch sand.' },
+        { t: 'Can I polish marble myself with polishing powder or a rented machine?', d: 'Polishing powder or paste can lift light dullness on a small area, such as a table top. On a floor, a rented buffing machine without the right diamond pads often leaves swirl marks or an uneven shine, and it cannot remove scratches or etching, because it skips the grinding and honing steps.' },
       ],
       links: [{ label: 'How to care for marble in the UAE climate', href: '/blog/how-to-care-for-marble-floors-uae' }],
     },
