@@ -5,15 +5,15 @@ import Fab from '@/components/marble/Fab';
 import HomeClient from '@/components/sections/home/HomeClient';
 
 export const metadata: Metadata = {
-  title: 'Marble Polishing Dubai | Floor Restoration UAE | MarblePro',
-  description: 'Marble floor polishing, crystallization, terrazzo and granite restoration in Dubai and across the UAE. Free inspection, open 24/7. Call 054 556 77 99.',
+  title: 'Marble Floor Polishing & Restoration in Dubai | MarblePro',
+  description: 'Marble, granite and terrazzo floor polishing and restoration at your home or office in Dubai and the UAE. Free inspection and quote. Reply within 30 minutes.',
   keywords: 'marble polishing, marble polishing dubai, marble floor restoration, marble crystallization, marble polishing company dubai',
   alternates: {
     canonical: 'https://www.marblepro.ae',
   },
   openGraph: {
-    title: 'Marble Polishing Dubai | Floor Restoration UAE | MarblePro',
-    description: 'Marble floor polishing, crystallization, terrazzo and granite restoration in Dubai and across the UAE. Free inspection, open 24/7. Call 054 556 77 99.',
+    title: 'Marble Floor Polishing & Restoration in Dubai | MarblePro',
+    description: 'Marble, granite and terrazzo floor polishing and restoration at your home or office in Dubai and the UAE. Free inspection and quote. Reply within 30 minutes.',
     url: 'https://www.marblepro.ae',
     images: [{ url: '/raw/twittercard.jpg', width: 1200, height: 630, alt: 'MarblePro marble polishing in Dubai, UAE' }],
   },
