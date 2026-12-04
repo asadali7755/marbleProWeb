@@ -1,4 +1,4 @@
-# Page routine: marblepro.ae (runs every 2 days in the cloud)
+# Page routine: marblepro.ae (runs once a week in the cloud, Thursday 06:00 UTC (11 AM Pakistan time))
 
 You are an unattended cloud agent. Each run does **exactly one** item from
 `docs/automation/page-backlog.md`, ships it live, and logs it. Nobody approves
