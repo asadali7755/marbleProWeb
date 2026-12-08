@@ -1,5 +1,6 @@
 import { NextRequest, NextResponse } from 'next/server';
 import { Resend } from 'resend';
+import { spamReasons, looksLikeSpam } from '../../../lib/spamCheck';
 
 // Set ENQUIRY_TO in Vercel to change the lead inbox without a code change.
 const LEADS_TO = process.env.ENQUIRY_TO || 'marbleprodxb@gmail.com';
@@ -76,6 +77,10 @@ export async function POST(req: NextRequest) {
     return NextResponse.json({ ok: false, error: 'invalid_phone' }, { status: 400 });
   }
 
+  // Flag, never drop: a flagged lead is still emailed with [SPAM?] in front.
+  const reasons = spamReasons(phone, `${name} ${work}`);
+  const spam = looksLikeSpam(reasons);
+
   const e = {
     type: escapeHtml(type),
     phone: escapeHtml(phone),
@@ -93,12 +98,13 @@ export async function POST(req: NextRequest) {
     const { error } = await resend.emails.send({
       from: LEADS_FROM,
       to: LEADS_TO,
-      subject: `[MarblePro] New ${type.replace(/[\r\n]/g, ' ')}`,
+      subject: `${spam ? '[SPAM?] ' : ''}[MarblePro] New ${type.replace(/[\r\n]/g, ' ')}`,
       html: `
         <div style="font-family:sans-serif;max-width:520px;margin:0 auto;padding:32px;background:#f9f6f1;border-radius:12px;border-top:4px solid #c4a060;">
           <div style="margin:0 0 8px;font-size:11px;text-transform:uppercase;letter-spacing:0.1em;color:#9a7a3c;font-weight:700;">marblepro.ae</div>
           <h2 style="margin:0 0 24px;font-size:22px;color:#1a1208;">New ${e.type}</h2>
           <table style="width:100%;border-collapse:collapse;">
+            ${spam ? row('Spam check', escapeHtml('Looks like spam: ' + reasons.join(', ')), true) : ''}
             ${row('Name', e.name, true)}
             ${row('Phone', e.phone, true)}
             ${row('Work', e.work)}
