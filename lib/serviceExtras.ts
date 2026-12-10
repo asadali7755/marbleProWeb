@@ -579,25 +579,32 @@ export const SERVICE_EXTRAS: Record<string, ExtraSection[]> = {
   ],
   'location-dubai': [
     {
-      eyebrow: 'Why it matters',
-      h2: 'Choosing a marble polishing company in Dubai',
+      eyebrow: 'Dubai areas',
+      h2: 'Where we polish marble in Dubai',
       body: [
-        'Dubai has many companies offering marble polishing, and the results can vary a lot. A cheap coating can look good for a few weeks and then fade, while rough work can leave swirl marks on expensive stone. A good marble polishing company should inspect your floor first, explain the process and put the price in writing.',
-        'MarblePro is a DED-licensed marble polishing company. The site visit is free, the quote is fixed for the agreed scope and our work comes with a 1-month written guarantee. We use diamond pads up to 3000 grit, Italian crystallization and a dust-free wet process.',
+        'We work all over Dubai. Three areas we visit often are Al Wasl, Downtown and Business Bay, and each one has its own kind of job.',
+      ],
+      items: [
+        { t: 'Al Wasl', d: 'Villas and townhouses with large marble floors on the ground floor and marble stairs between floors. The entrance and hallway lose their shine first.' },
+        { t: 'Downtown', d: 'Apartments in towers, often with marble or other stone in the living areas, bathrooms and kitchens. Work is planned with the building rules in mind.' },
+        { t: 'Business Bay', d: 'Apartments, offices and showrooms. Busy entrances and reception floors wear in clear walking paths.' },
+      ],
+      links: [
+        { label: 'Marble polishing in Al Wasl', href: '/locations/al-wasl' },
       ],
     },
     {
-      eyebrow: 'Dubai properties',
-      h2: 'Marble polishing for every type of Dubai property',
+      eyebrow: 'Villas and towers',
+      h2: 'Working in Dubai villas and apartment buildings',
       items: [
-        { t: 'Villas', d: 'Living rooms, stairs and entrances in communities such as Palm Jumeirah, Emirates Hills and Arabian Ranches.' },
-        { t: 'Apartments', d: 'Towers in Downtown, Dubai Marina, JBR and Business Bay. We plan around your building hours.' },
-        { t: 'Offices and showrooms', d: 'DIFC and Business Bay spaces, with overnight or weekend work available.' },
+        { t: 'Villas', d: 'We park close to the house, move furniture where needed and cover walls, doors and skirting. We work one area at a time, so the rest of the house stays in use.' },
+        { t: 'Apartment towers', d: 'Many Dubai buildings ask for a work permit or notice before contractors arrive, and some set fixed working hours. Tell us the building name when you book, and we plan the visit around its rules.' },
+        { t: 'Service lifts and parking', d: 'In towers we use the service lift and the loading or visitor parking the building gives us.' },
+        { t: 'Offices and showrooms', d: 'We agree the work hours with you, so staff and customers can keep using the space.' },
       ],
       links: [
         { label: 'Commercial floor polishing', href: '/services/commercial-floor-polishing-dubai' },
-        { label: 'Floor polishing Dubai', href: '/services/floor-polishing-dubai' },
-        { label: 'Marble polishing in Al Wasl', href: '/locations/al-wasl' },
+        { label: 'Marble stairs polishing', href: '/services/marble-stairs-polishing-dubai' },
       ],
     },
     {
@@ -605,24 +612,36 @@ export const SERVICE_EXTRAS: Record<string, ExtraSection[]> = {
       h2: 'How to book marble polishing in Dubai',
       numbered: true,
       items: [
-        { t: 'Call or WhatsApp', d: 'Send a photo of the floor and tell us your area.' },
-        { t: 'Free site visit', d: 'We check the stone and measure the area.' },
-        { t: 'Fixed quote', d: 'You get a clear price with no obligation.' },
-        { t: 'Polish and handover', d: 'We finish the work, then check the floor with you.' },
+        { t: 'Call or WhatsApp', d: 'Send a photo of the floor and tell us your area and building. We reply within 30 minutes.' },
+        { t: 'Agree a time', d: 'We give you a visit time based on our schedule.' },
+        { t: 'Free site inspection', d: 'We check the stone, measure the area and give you a quote. There is no charge for this.' },
+        { t: 'Work and handover', d: 'We do the work at your property, then check the floor with you and explain how to clean it.' },
       ],
     },
     {
       eyebrow: 'Dubai services',
-      h2: 'Our most requested services in Dubai',
+      h2: 'Main stone services in Dubai',
       body: [
-        'Marble polishing is the main job, but many Dubai homes also need restoration for deep damage, crystallization for a stronger finish or stain removal on pale stones such as Crema Marfil and Calacatta.',
+        'Marble polishing is the job we do most in Dubai. Many homes also need restoration for deeper damage, crystallization and sealing for a stronger finish, or stain removal on pale marble such as Crema Marfil and Calacatta.',
       ],
       links: [
-        { label: 'Marble polishing Dubai', href: '/services/marble-polishing-dubai' },
-        { label: 'Marble cleaning', href: '/services/marble-cleaning-dubai' },
+        { label: 'How marble floor polishing works', href: '/services/marble-polishing-dubai' },
+        { label: 'Floor polishing Dubai', href: '/services/floor-polishing-dubai' },
         { label: 'Marble floor restoration', href: '/services/marble-floor-restoration' },
+        { label: 'Marble repair Dubai', href: '/services/marble-scratch-repair-dubai' },
         { label: 'Crystallization and sealing', href: '/services/crystallization-sealing' },
+        { label: 'Marble cleaning', href: '/services/marble-cleaning-dubai' },
         { label: 'Yellow stain removal', href: '/services/yellow-stain-removing' },
+      ],
+    },
+    {
+      eyebrow: 'Questions',
+      h2: 'Questions from Dubai customers',
+      items: [
+        { t: 'Do you work in my part of Dubai?', d: 'Our team works across Dubai. Share your location and we will agree a visit time with you.' },
+        { t: 'My building needs a permit. Can you help?', d: 'Yes. Tell us the building name and what the management asks for, and we plan the visit with them.' },
+        { t: 'Is the site inspection free?', d: 'Yes. We inspect the floor and give you a quote at no cost.' },
+        { t: 'Can I clean marble with vinegar or lemon?', d: 'No. Vinegar, lemon and other acids etch marble and leave dull marks. Use a pH-neutral stone cleaner.' },
       ],
     },
   ],
