@@ -89,6 +89,11 @@ export const metadata: Metadata = {
     card: 'summary_large_image',
     images: [OG_IMAGE],
   },
+
+  // ChatGPT Business Hub (Businesses in ChatGPT) website ownership verification.
+  other: {
+    'business-profile-verification': 'iuwnk5hZubKuCVc8eK5sotMmhGn-GB05JboEBOfrTxY',
+  },
 };
 
 const schemaOrg = {
