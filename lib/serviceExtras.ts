@@ -737,6 +737,26 @@ export const SERVICE_EXTRAS: Record<string, ExtraSection[]> = {
       ],
     },
     {
+      eyebrow: 'Countertops',
+      h2: 'Countertop polishing in Sharjah',
+      body: [
+        'Alongside floors, we polish kitchen tops and bathroom vanities in Sharjah homes and offices. Lemon, vinegar and cleaning sprays leave dull etch marks on marble, oil soaks into granite that has lost its seal, and quartz and Corian pick up scratches and heat marks.',
+        'We polish tops in place, with the sink and taps left where they are, and we cover the cabinets and walls before we start. If you are not sure what your top is made of, send a photo on WhatsApp and we will tell you.',
+      ],
+      items: [
+        { t: 'Marble kitchen tops and vanities', d: 'Etch marks, rings and stains removed, then sealed with a food-safe sealer.' },
+        { t: 'Granite countertops', d: 'Dull areas polished and the stone resealed so oil stops soaking in.' },
+        { t: 'Quartz and Corian tops', d: 'Light scratches and dull patches polished out with the right method for each surface.' },
+        { t: 'Marble tables', d: 'Dining, coffee and console tables polished at your home.' },
+      ],
+      links: [
+        { label: 'Marble countertop polishing', href: '/services/marble-countertop-polishing' },
+        { label: 'Kitchen top polishing', href: '/services/kitchen-top-polishing' },
+        { label: 'Granite polishing', href: '/services/granite-polishing' },
+        { label: 'Marble table polishing', href: '/services/marble-table-polishing-dubai' },
+      ],
+    },
+    {
       eyebrow: 'How it works',
       h2: 'How to book in Sharjah',
       numbered: true,
@@ -753,6 +773,7 @@ export const SERVICE_EXTRAS: Record<string, ExtraSection[]> = {
       items: [
         { t: 'Where is your office?', d: 'Our office is in Muwaileh Commercial, Sharjah. Our team works across the UAE.' },
         { t: 'Can you work in a tenanted flat?', d: 'Yes, with the owner or tenant present. Agree this with us when you book.' },
+        { t: 'Do you polish kitchen countertops in Sharjah?', d: 'Yes. We polish marble, granite, quartz and Corian kitchen tops and vanities in place, without removing the sink.' },
         { t: 'Do you charge for the inspection?', d: 'No. The site visit and quote are free.' },
       ],
     },
@@ -1340,8 +1361,12 @@ export const SERVICE_EXTRAS: Record<string, ExtraSection[]> = {
         { t: 'Do I need to remove my sink?', d: 'No. We work with the sink and taps in place.' },
         { t: 'How often should I reseal?', d: 'It depends on use. If water stops beading on the surface, it is time to reseal.' },
         { t: 'Can you fix a chipped edge?', d: 'Usually, yes. We fill the chip and blend it into the edge.' },
+        { t: 'Do you polish countertops in Sharjah?', d: 'Yes. Our office is in Muwaileh, Sharjah, and we also work across Dubai and the rest of the UAE.' },
       ],
-      links: [{ label: 'Etch marks on marble countertops', href: '/blog/etch-marks-on-marble-countertops' }],
+      links: [
+        { label: 'Etch marks on marble countertops', href: '/blog/etch-marks-on-marble-countertops' },
+        { label: 'Marble polishing in Sharjah', href: '/locations/sharjah' },
+      ],
     },
   ],
   'kitchen-top-polishing': [

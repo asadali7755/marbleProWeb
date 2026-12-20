@@ -4,6 +4,7 @@
 export interface Location {
   slug: string; name: string; ar: string; h1: string; eyebrow: string;
   intro: string; body: string[]; areas: string[];
+  seoDescription?: string;
   stats: { l: string; v: string }[];
 }
 
@@ -19,9 +20,10 @@ export const LOCATIONS: Location[] = [
     areas:['Saadiyat Island','Yas Island','Al Reem Island','Khalifa City','Mussafah','Corniche','Al Raha Beach','Al Bateen','Al Mushrif'],
     stats:[{l:'Response time',v:'Within 30 min'},{l:'Site inspection',v:'Free'},{l:'Visit time',v:'Agreed with you'},{l:'Top service',v:'Quartz polishing'},{l:'Starting price',v:'From AED 70 / m²'}]},
   { slug:'sharjah', name:'Sharjah', ar:'الشارقة', h1:'Marble Polishing Sharjah — Marble & Heritage Terrazzo Specialist', eyebrow:'03 — Sharjah Stone Care',
+    seoDescription:'Marble polishing in Sharjah from our Muwaileh office: floors, terrazzo, granite and kitchen tops. From AED 40/m², free site visit. 054 556 77 99.',
     intro:'Our office is in Sharjah, so marble polishing in Sharjah is home ground for MarblePro. The emirate also has some of the UAE\'s most beautiful heritage terrazzo, and we bring out the stone chips hidden under decades of foot traffic.',
     body:['Every MarblePro service is available in Sharjah: marble and floor polishing, marble floor restoration, terrazzo, granite and quartz polishing, Corian and kitchen top polishing, and yellow stain removal.','Many older Sharjah buildings combine marble, terrazzo and granite in a single floor plan — we handle all three in one visit, with the right machinery for each stone type.'],
-    areas:['Al Khan','Al Majaz','Al Nahda','Al Qasimia','Al Taawun','Muwaileh','Al Mamzar','University City','Al Yarmook'],
+    areas:['Al Khan','Al Majaz','Al Nahda','Al Qasimia','Al Taawun','Muwaileh','Al Mamzar','University City','Al Yarmook','Aljada','Al Zahia'],
     stats:[{l:'Response time',v:'Within 30 min'},{l:'Site inspection',v:'Free'},{l:'Specialty',v:'Terrazzo restoration'},{l:'Top service',v:'Terrazzo polishing'},{l:'Starting price',v:'From AED 40 / m²'}]},
   { slug:'ajman', name:'Ajman', ar:'عجمان', h1:'Marble Polishing Ajman — Coastal Villas & Apartments', eyebrow:'04 — Ajman Coastal Service',
     intro:"Marble polishing in Ajman has one extra challenge: salt air and humidity dull stone in coastal villas and beachfront apartments faster than inland. Our polishing and crystallization in Ajman uses sealers suited to coastal homes.",
