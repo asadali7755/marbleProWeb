@@ -4,12 +4,15 @@
 export interface Location {
   slug: string; name: string; ar: string; h1: string; eyebrow: string;
   intro: string; body: string[]; areas: string[];
+  seoTitle?: string;
   seoDescription?: string;
   stats: { l: string; v: string }[];
 }
 
 export const LOCATIONS: Location[] = [
-  { slug:'dubai', name:'Dubai', ar:'دبي', h1:'Marble Polishing Company in Dubai — Villas, Towers & Showrooms', eyebrow:'01 — Marble Polishing Company Dubai',
+  { slug:'dubai', name:'Dubai', ar:'دبي', h1:'Marble Polishing Across Dubai — Palm Jumeirah to Mirdif', eyebrow:'01 — Marble Polishing Across Dubai',
+    seoTitle:'Marble Polishing Across Dubai: Palm to Mirdif | MarblePro',
+    seoDescription:'Marble polishing in every Dubai area: Palm Jumeirah, Marina, Downtown, Al Wasl, JVC and more. From AED 70/m², free site visit, reply in 30 min.',
     intro:'MarblePro polishes marble and stone floors across Dubai, from villas in Al Wasl to apartments and offices in Downtown and Business Bay. All work is done at your property. The site inspection and quote are free.',
     body:['Our team works across Dubai. Our office is in Muwaileh Commercial, Sharjah, and we travel to your villa, apartment, office or showroom with everything needed for the job. Nothing is taken away to a workshop.','Every MarblePro service is available in Dubai: marble and floor polishing, marble floor restoration, terrazzo, granite, travertine, limestone and onyx polishing, quartz, Corian and kitchen top polishing, stairs and table polishing, grout and joint repair, crystallization and sealing, and yellow stain removal. We reply within 30 minutes and agree a visit time with you based on our schedule.'],
     areas:['Al Wasl','Downtown','Business Bay','Palm Jumeirah','Emirates Hills','DIFC','Marina','JBR','Al Barsha','Jumeirah','Mirdif','Arabian Ranches','Damac Hills','Dubai Hills','JVC'],
@@ -51,6 +54,7 @@ export const LOCATIONS: Location[] = [
     areas:['Dibba Al-Fujairah','Dibba Al-Hisn','Dibba Port','Al Aqah'],
     stats:[{l:'Response time',v:'Within 30 min'},{l:'Site inspection',v:'Free'},{l:'Specialty',v:'Coastal homes'},{l:'Top service',v:'Marble polishing'},{l:'Starting price',v:'From AED 40 / m²'}]},
   { slug:'al-wasl', name:'Al Wasl', ar:'الوصل', h1:'Marble Polishing in Al Wasl, Dubai — Villas & Townhouses', eyebrow:'Dubai Area — Al Wasl',
+    seoDescription:'Marble floor and stairs polishing for Al Wasl villas and townhouses. From AED 70/m², free site inspection and a fixed quote. Reply within 30 minutes.',
     intro:'Marble polishing in Al Wasl, Dubai, for villas and townhouses. Floors and stairs polished at your home. The site inspection and quote are free.',
     body:['Al Wasl is a residential part of Dubai with many villas and townhouses. Many of them have marble floors in the living areas and marble stairs between floors. Over the years, sand, foot traffic and cleaning products leave the stone dull and scratched.','Every MarblePro service is available in Al Wasl: marble and floor polishing, stairs polishing, crystallization and sealing, scratch and crack repair, grout and joint repair, and yellow stain removal. All work is done at your home. Our office is in Muwaileh Commercial, Sharjah, and our team works across Dubai and the rest of the UAE.'],
     areas:['Al Wasl','Jumeirah','Downtown','Business Bay'],

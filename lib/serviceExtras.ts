@@ -136,8 +136,9 @@ export const SERVICE_EXTRAS: Record<string, ExtraSection[]> = {
         'We polish marble in villas, apartments, offices, hotels and showrooms across Dubai, including Palm Jumeirah, Emirates Hills, Downtown, DIFC, Dubai Marina, JBR, Business Bay, Al Barsha, Jumeirah, Mirdif, Arabian Ranches and Damac Hills. Our office is in Muwaileh Commercial, Sharjah, and the team works across the UAE.',
       ],
       links: [
-        { label: 'Marble polishing company in Dubai', href: '/locations/dubai' },
-        { label: 'Floor polishing Dubai', href: '/services/floor-polishing-dubai' },
+        { label: 'Book marble floor polishing in Dubai', href: '/' },
+        { label: 'Marble polishing across Dubai areas', href: '/locations/dubai' },
+        { label: 'Granite and terrazzo floor polishing', href: '/services/floor-polishing-dubai' },
       ],
     },
     {
@@ -582,15 +583,22 @@ export const SERVICE_EXTRAS: Record<string, ExtraSection[]> = {
       eyebrow: 'Dubai areas',
       h2: 'Where we polish marble in Dubai',
       body: [
-        'We work all over Dubai. Three areas we visit often are Al Wasl, Downtown and Business Bay, and each one has its own kind of job.',
+        'We work all over Dubai, in villa communities and in apartment towers. The type of property changes how we plan the job, so tell us your area and building when you book.',
       ],
       items: [
-        { t: 'Al Wasl', d: 'Villas and townhouses with large marble floors on the ground floor and marble stairs between floors. The entrance and hallway lose their shine first.' },
-        { t: 'Downtown', d: 'Apartments in towers, often with marble or other stone in the living areas, bathrooms and kitchens. Work is planned with the building rules in mind.' },
+        { t: 'Al Wasl and Jumeirah', d: 'Villas and townhouses with large marble floors on the ground floor and marble stairs between floors. The entrance and hallway lose their shine first.' },
+        { t: 'Palm Jumeirah', d: 'Villas and apartments close to the beach. Sand comes in on shoes and scratches marble floors and steps, so entrances and terraces dull quickly.' },
+        { t: 'Downtown and DIFC', d: 'Apartments and offices in towers, often with marble in the living areas, bathrooms and lobbies. Work is planned with the building rules in mind.' },
         { t: 'Business Bay', d: 'Apartments, offices and showrooms. Busy entrances and reception floors wear in clear walking paths.' },
+        { t: 'Dubai Marina and JBR', d: 'Apartments in towers by the sea. Sand and busy corridors leave walking paths and fine scratches on the stone.' },
+        { t: 'JVC and Al Barsha', d: 'Apartments, townhouses and villas. Many have marble or granite kitchen tops and vanities that we polish along with the floors.' },
+        { t: 'Emirates Hills, Dubai Hills, Arabian Ranches and Damac Hills', d: 'Large family villas with marble floors, stairs and kitchen tops. We polish one area at a time, so the rest of the house stays in use.' },
+        { t: 'Mirdif', d: 'Villas and townhouses, some with older marble or terrazzo floors that need restoration before they are polished.' },
       ],
       links: [
         { label: 'Marble polishing in Al Wasl', href: '/locations/al-wasl' },
+        { label: 'Marble floor polishing in Dubai', href: '/' },
+        { label: 'Kitchen top polishing', href: '/services/kitchen-top-polishing' },
       ],
     },
     {
@@ -911,7 +919,8 @@ export const SERVICE_EXTRAS: Record<string, ExtraSection[]> = {
         { t: 'Mosaic floors', d: 'Stone patterns, borders and inlays, cleaned and polished piece by piece.' },
       ],
       links: [
-        { label: 'Marble polishing Dubai', href: '/services/marble-polishing-dubai' },
+        { label: 'Marble floor polishing in Dubai', href: '/' },
+        { label: 'How marble polishing works', href: '/services/marble-polishing-dubai' },
         { label: 'Granite polishing', href: '/services/granite-polishing' },
         { label: 'Terrazzo polishing', href: '/services/terrazzo-polishing-dubai' },
         { label: 'Travertine polishing', href: '/services/travertine-polishing-dubai' },
@@ -950,7 +959,7 @@ export const SERVICE_EXTRAS: Record<string, ExtraSection[]> = {
         'We polish stone floors in villas, apartments, offices, hotels and retail spaces across Dubai. Lived-in homes can stay occupied while we work. For offices and shops, we can plan overnight or weekend work to keep your business running. We are available 24 hours, 7 days a week.',
       ],
       links: [
-        { label: 'Our work in Dubai', href: '/locations/dubai' },
+        { label: 'Areas we cover in Dubai', href: '/locations/dubai' },
         { label: 'Project gallery', href: '/gallery' },
       ],
     },

@@ -23,7 +23,7 @@ export async function generateMetadata(
   const { slug } = await params;
   const l = getLocation(slug);
   if (!l) return {};
-  const title = fitTitle(l.h1, ' | MarblePro', l.name);
+  const title = l.seoTitle ?? fitTitle(l.h1, ' | MarblePro', l.name);
   const description = l.seoDescription ?? fitDescription(l.intro, `Quote on WhatsApp · ${PHONE_DISPLAY}.`);
   const url = `${SITE}/locations/${l.slug}`;
   return {
