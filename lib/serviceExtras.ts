@@ -1398,6 +1398,35 @@ export const SERVICE_EXTRAS: Record<string, ExtraSection[]> = {
       ],
     },
     {
+      eyebrow: 'By material',
+      h2: 'Kitchen top polishing by material',
+      items: [
+        { t: 'Granite kitchen tops', d: 'Granite is hard, so it rarely etches. Over time it loses its shine and its seal, and oil can soak in near the hob. We polish the surface and reseal it.' },
+        { t: 'Marble kitchen tops', d: 'Lemon, vinegar and some cleaners leave dull etch marks on marble. We polish these out, then seal the top so stains soak in more slowly.' },
+        { t: 'Quartz kitchen tops', d: 'Quartz is made with resin, so we polish it with low heat and gentle pads. It usually does not need a sealer.' },
+        { t: 'Corian and solid surface tops', d: 'Corian can be sanded and refinished, so scratches and light heat marks can often be removed and the finish matched.' },
+        { t: 'Terrazzo tops', d: 'We check the stone chips and the binder first, then choose pads and a sealer that suit them.' },
+      ],
+      links: [
+        { label: 'Marble countertop polishing', href: '/services/marble-countertop-polishing' },
+        { label: 'Granite polishing', href: '/services/granite-polishing' },
+        { label: 'Quartz polishing', href: '/services/quartz-polishing' },
+        { label: 'Corian countertop polishing', href: '/services/corian-countertop-polishing' },
+      ],
+    },
+    {
+      eyebrow: 'Sealing',
+      h2: 'Kitchen top sealing in Dubai',
+      body: [
+        'Granite and marble are porous, so oil, coffee and wine can soak in and leave dark marks. A sealer slows this down. It does not make the stone stain-proof, and it wears off over time with daily cleaning.',
+        'To check your top, put a few drops of water on it and wait a few minutes. If the stone turns darker, the seal has worn off and the top needs sealing again.',
+        'If you were looking for a granite or marble sealer to apply yourself, remember that a dull or stained top should be cleaned and polished first. Otherwise the stain is sealed in. We clean, polish and seal the top, using a food-safe sealer on stone.',
+      ],
+      links: [
+        { label: 'Crystallization and sealing', href: '/services/crystallization-sealing' },
+      ],
+    },
+    {
       eyebrow: 'Our process',
       h2: 'How the job works',
       numbered: true,
@@ -1407,11 +1436,18 @@ export const SERVICE_EXTRAS: Record<string, ExtraSection[]> = {
         { t: 'Polish in place', d: 'We protect the kitchen and work around sinks and taps.' },
         { t: 'Seal where it helps', d: 'We seal porous stone with a food-safe product. Quartz and Corian usually do not need it.' },
       ],
+    },
+    {
+      eyebrow: 'Aftercare',
+      h2: 'Keeping your kitchen top looking good',
+      items: [
+        { t: 'Wipe spills quickly', d: 'Lemon, vinegar, wine and coffee cause most marks on marble and on unsealed granite.' },
+        { t: 'Use a mild cleaner', d: 'Warm water with a little pH-neutral soap is enough. Avoid bleach, vinegar and scouring powders.' },
+        { t: 'Use boards and trivets', d: 'Cutting boards stop knife scratches, and trivets protect quartz and Corian from hot pans.' },
+        { t: 'Check the seal each year', d: 'Do the water drop test. If the stone darkens, it is time to seal it again.' },
+      ],
       links: [
-        { label: 'Marble countertop polishing', href: '/services/marble-countertop-polishing' },
-        { label: 'Quartz polishing', href: '/services/quartz-polishing' },
-        { label: 'Corian countertop polishing', href: '/services/corian-countertop-polishing' },
-        { label: 'Granite polishing', href: '/services/granite-polishing' },
+        { label: 'Cleaning a stone kitchen top with baking soda', href: '/blog/clean-stone-kitchen-countertop-baking-soda' },
       ],
     },
     {
@@ -1421,6 +1457,8 @@ export const SERVICE_EXTRAS: Record<string, ExtraSection[]> = {
         { t: 'How long will my kitchen be out of use?', d: 'It depends on the material and the size of the top. We confirm the time after the inspection.' },
         { t: 'Is the sealer safe for food areas?', d: 'We use a food-safe sealer on stone kitchen tops.' },
         { t: 'Can you polish only one section?', d: 'Sometimes, but the repair can show. We usually suggest polishing the full run so the shine stays even.' },
+        { t: 'Do I need to remove the sink or hob?', d: 'No. We polish the top in place and work around the sink, taps and hob.' },
+        { t: 'Do you polish kitchen tops outside Dubai?', d: 'Yes. Our office is in Muwaileh, Sharjah, and we polish kitchen tops in Dubai, Sharjah, Abu Dhabi and the rest of the UAE.' },
       ],
       links: [{ label: 'Which kitchen tops can be polished?', href: '/blog/which-kitchen-tops-can-be-polished' }],
     },

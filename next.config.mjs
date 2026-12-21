@@ -50,9 +50,9 @@ const nextConfig = {
       { source: '/blog/calacatta-marble-polishing-dubai', destination: '/blog/how-to-care-for-calacatta-marble', permanent: true },
       { source: '/blog/travertine-polishing-dubai', destination: '/blog/travertine-floors-filled-or-unfilled', permanent: true },
       { source: '/blog/marble-crystallization-sealing-dubai', destination: '/blog/crystallization-or-sealing', permanent: true },
-      { source: '/blog/kitchen-top-polishing-dubai', destination: '/blog/which-kitchen-tops-can-be-polished', permanent: true },
+      { source: '/blog/kitchen-top-polishing-dubai', destination: '/services/kitchen-top-polishing', permanent: true },
       { source: '/blog/yellow-stain-removing-marble-dubai', destination: '/blog/why-white-marble-turns-yellow', permanent: true },
-      { source: '/blog/marble-countertop-polishing-dubai', destination: '/blog/etch-marks-on-marble-countertops', permanent: true },
+      { source: '/blog/marble-countertop-polishing-dubai', destination: '/services/marble-countertop-polishing', permanent: true },
       { source: '/blog/emperador-marble-polishing-dubai', destination: '/blog/emperador-marble-care', permanent: true },
       { source: '/blog/crema-marfil-marble-polishing-dubai', destination: '/blog/crema-marfil-dull-or-patchy', permanent: true },
       // Near-duplicate bot articles removed in October 2026. Price and cost
