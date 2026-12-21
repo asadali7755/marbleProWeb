@@ -368,7 +368,7 @@ function ProcessVideo() {
   };
 
   return (
-    <div ref={wrapRef} style={{ borderRadius: 22, overflow: 'hidden', aspectRatio: '4/5', position: 'relative', background: '#1a1410' }}>
+    <div ref={wrapRef} className="process-video" style={{ borderRadius: 22, overflow: 'hidden', position: 'relative', background: '#1a1410' }}>
       <script
         type="application/ld+json"
         dangerouslySetInnerHTML={{ __html: JSON.stringify({
