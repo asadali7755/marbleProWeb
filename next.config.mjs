@@ -41,7 +41,9 @@ const nextConfig = {
       // The 15 bot articles moved to question-style URLs (7 Nov 2026), so their
       // URLs no longer repeat the keywords the service pages target.
       { source: '/blog/marble-floor-restoration-dubai', destination: '/blog/marble-restoration-in-business-bay-towers', permanent: true },
-      { source: '/blog/onyx-marble-polishing-dubai', destination: '/blog/onyx-care-guide', permanent: true },
+      { source: '/services/onyx-marble-polishing-dubai', destination: '/services', permanent: true },
+      { source: '/blog/onyx-marble-polishing-dubai', destination: '/services', permanent: true },
+      { source: '/blog/onyx-care-guide', destination: '/services', permanent: true },
       { source: '/blog/corian-countertop-polishing-dubai', destination: '/blog/can-corian-be-repaired', permanent: true },
       { source: '/blog/quartz-polishing-dubai', destination: '/blog/can-quartz-be-polished', permanent: true },
       { source: '/blog/granite-polishing-dubai', destination: '/blog/does-granite-need-polishing', permanent: true },
@@ -97,8 +99,8 @@ const nextConfig = {
       { source: '/blog/calacatta-marble-polishing-dubai-shine', destination: '/services/calacatta-marble-polishing-dubai', permanent: true },
       { source: '/blog/calacatta-marble-polishing-dubai-abu-dhabi', destination: '/services/calacatta-marble-polishing-dubai', permanent: true },
       { source: '/blog/calacatta-marble-polishing-dubai-hills', destination: '/services/calacatta-marble-polishing-dubai', permanent: true },
-      { source: '/blog/onyx-marble-polishing-dubai-costs', destination: '/blog/marble-polishing-cost-dubai', permanent: true },
-      { source: '/blog/onyx-marble-polishing-dubai-golden', destination: '/services/onyx-marble-polishing-dubai', permanent: true },
+      { source: '/blog/onyx-marble-polishing-dubai-costs', destination: '/services', permanent: true },
+      { source: '/blog/onyx-marble-polishing-dubai-golden', destination: '/services', permanent: true },
       { source: '/blog/travertine-polishing-dubai-price', destination: '/blog/marble-polishing-cost-dubai', permanent: true },
       { source: '/blog/travertine-polishing-dubai-area', destination: '/services/travertine-polishing-dubai', permanent: true },
       { source: '/blog/travertine-polishing-dubai-floor', destination: '/services/travertine-polishing-dubai', permanent: true },

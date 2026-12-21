@@ -59,9 +59,9 @@ function ServicesHero() {
         <div className="marble-veins" />
         <div style={{ maxWidth: 1280, margin: '0 auto', position: 'relative', zIndex: 2 }}>
           <span className="eyebrow-pill"><span className="pulse" /> Services · across all 7 emirates</span>
-          <h1>26 Specialised <em>Stone Polishing Services</em> in Dubai &amp; UAE — Marble, Terrazzo, Granite &amp; <em>More.</em></h1>
+          <h1>25 Specialised <em>Stone Polishing Services</em> in Dubai &amp; UAE — Marble, Terrazzo, Granite &amp; <em>More.</em></h1>
           <p className="lead">
-            Twenty-six marble polishing services from one specialist team. From Travertine and Onyx to Crema Marfil,
+            Twenty-five marble polishing services from one specialist team. From Travertine to Crema Marfil,
             Calacatta and Emperador — every natural stone, every emirate, same diamond-grade process backed
             by a 1-month written guarantee.
           </p>
@@ -137,61 +137,6 @@ function TravertineFeature() {
           {/* SEO keyword chip */}
           <div className="trav-chip">
             <span>Travertine Polishing · Dubai · UAE</span>
-          </div>
-        </div>
-
-      </div>
-    </section>
-  );
-}
-
-function OnyxFeature() {
-  const { open } = useRequestCall();
-  const cities = ['Dubai','Abu Dhabi','Sharjah','Ajman','Ras Al Khaimah','Fujairah'];
-  return (
-    <section className="onyx-section" id="onyx-feature" data-screen-label="onyx">
-      <div className="onyx-inner">
-
-        {/* ── Left: Image ── */}
-        <div className="onyx-img-wrap">
-          <div className="onyx-img" style={{ backgroundImage: 'url("/images/services/onyx-marble-polishing-dubai.webp")' }} />
-          <div className="onyx-img-overlay" />
-          <div className="onyx-badge">
-            <span className="onyx-badge-label">Delicate stone</span>
-            <span className="onyx-badge-num">Onyx</span>
-            <span className="onyx-badge-sub">Most delicate stone in UAE</span>
-          </div>
-          <div className="onyx-chip">
-            <span>Onyx Marble Polishing · Dubai · UAE</span>
-          </div>
-        </div>
-
-        <div className="fs-top">
-          <span className="sec-eyebrow" style={{ color: 'var(--gold)', opacity: 1 }}>— Delicate stone · Handle with care</span>
-          <h2 className="onyx-h2">Onyx Marble Polishing &amp;<br/><em>Restoration in Dubai &amp; UAE.</em></h2>
-          <p className="onyx-intro">Onyx is the rarest, most visually dramatic — and most delicate — natural stone used in UAE luxury interiors. A single wrong pass with an abrasive can permanently damage its translucent surface. MarblePro&apos;s technicians deliver <strong>onyx marble polishing in Dubai</strong> with surgical precision: the right grit, the right pressure, and zero shortcuts.</p>
-          <p style={{ fontSize: 15, lineHeight: 1.7, opacity: 0.82, marginTop: 16 }}>Found in backlit feature walls, luxury bathroom vanities, reception counters and statement staircases, onyx demands specialist knowledge at every stage. Our <strong>onyx restoration</strong> process addresses micro-scratches, etch marks and dull patches without removing the stone&apos;s signature translucency. From <strong>onyx polishing in Abu Dhabi</strong> palace interiors to <strong>onyx marble care Sharjah</strong> boutique hotels and <strong>onyx stone polishing in Ajman</strong> private residences — we treat every onyx surface as the investment piece it is.</p>
-        </div>
-        <div className="fs-bot">
-          <div className="onyx-feats">
-            {[
-              { t: 'Ultra-fine grit sequence',   d: 'We start no coarser than 400 grit on onyx — standard 50-grit opening cuts would shatter the surface.' },
-              { t: 'Translucency preserved',     d: 'Specialised technique maintains the deep, backlit glow that makes onyx worth every dirham.' },
-              { t: 'Etch & acid mark reversal',  d: 'Water, citrus and cleaning chemicals leave white hazes on onyx — we reverse them without structural damage.' },
-              { t: 'Crack & fissure filling',    d: 'Natural fissures in onyx stabilised with UV-cured resin before polishing — invisible after treatment.' },
-              { t: 'Backlit panel restoration',  d: 'Feature walls and illuminated panels restored to full transparency — light passes through evenly again.' },
-              { t: 'White-glove site protection',d: 'Surrounding surfaces masked and padded; zero abrasive dust reaches adjacent finishes during the job.' },
-            ].map((f) => (
-              <div className="onyx-feat" key={f.t}>
-                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2.5" strokeLinecap="round" strokeLinejoin="round" style={{ color: 'var(--gold)', flexShrink: 0, marginTop: 2 }}><polyline points="20 6 9 17 4 12"/></svg>
-                <div><strong>{f.t}</strong><span>{f.d}</span></div>
-              </div>
-            ))}
-          </div>
-          <div className="trav-cities">{cities.map((c) => <span key={c} className="trav-city">{c}</span>)}</div>
-          <div style={{ display: 'flex', gap: 12, flexWrap: 'wrap', marginTop: 28 }}>
-            <Link href="/#quote" className="btn btn-primary">Get an Onyx Quote<span className="arr"><svg width="10" height="10" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2.6" strokeLinecap="round" strokeLinejoin="round"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg></span></Link>
-            <a href={`tel:${PHONE_TEL}`} className="btn btn-secondary">Call {PHONE_DISPLAY}</a>
           </div>
         </div>
 
@@ -571,7 +516,6 @@ export default function ServicesClient() {
       <Welcome />
       <Stats />
       <TravertineFeature />
-      <OnyxFeature />
       <CremaMarfilFeature />
       <CalacattaFeature />
       <EmperadorFeature />

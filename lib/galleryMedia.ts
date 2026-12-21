@@ -329,11 +329,11 @@ const PHOTOS_COUNTERTOPS: PhotoGroup[] = [
   },
   {
     title: 'Vanities and kitchen tops',
-    body: 'A honey onyx vanity, a grey granite kitchen top and a dark marble bathroom ledge. Each stone needs its own method, and each top here has an even finish.',
+    body: 'A marble vanity, a grey granite kitchen top and a dark marble bathroom ledge. Each stone needs its own method, and each top here has an even finish.',
     service: COUNTERTOP,
     areas: ['Emirates Hills', 'Mirdif', 'Al Nahda in Sharjah'],
     photos: [
-      { src: '/images/projects/honey-onyx-bathroom-vanity-polishing-dubai.jpg', alt: 'Honey onyx bathroom vanity polished to a high-gloss finish by MarblePro', caption: 'Honey onyx bathroom vanity', w: 2040, h: 1530 },
+      { src: '/images/projects/marble-bathroom-vanity-polishing-dubai.jpg', alt: 'Marble bathroom vanity polished to a high-gloss finish by MarblePro', caption: 'Marble bathroom vanity', w: 2040, h: 1530 },
       { src: '/images/projects/granite-kitchen-countertop-polishing-dubai.jpg', alt: 'Dark grey granite kitchen countertop polished by MarblePro', caption: 'Grey granite kitchen top', w: 960, h: 1280 },
       photo('dark-marble-bathroom-ledge-dubai', 'Dark marble bathroom ledge with white veins', 'Dark marble bathroom ledge', 1280, 450),
     ],
@@ -348,7 +348,7 @@ export const GALLERY_CATEGORIES: GalleryCategory[] = [
     cover: '/images/projects/polished-marble-floor-dubai-10.webp',
     beforeAfter: [
       ba('emperador', 'Emperador marble floor', 'Dull, etched → deep gloss'),
-      ba('onyx', 'Onyx marble floor', 'Scratched → polished'),
+      ba('stone', 'Marble floor', 'Scratched → polished'),
       ba('ba2', 'Bathroom stone floor', 'Dull → high gloss'),
       ba('ba1', 'Marble floor restoration', 'Before → after', true),
       ba('ba4', 'Terrazzo floor', 'Before → after', true),
@@ -378,8 +378,8 @@ export const GALLERY_CATEGORIES: GalleryCategory[] = [
   {
     id: 'countertops',
     title: 'Countertops & tables',
-    intro: 'Kitchen islands, vanities, bathroom tops and tables — marble, granite, onyx, quartz, quartzite and Corian.',
-    cover: '/images/projects/honey-onyx-bathroom-vanity-polishing-dubai.jpg',
+    intro: 'Kitchen islands, vanities, bathroom tops and tables — marble, granite, quartz, quartzite and Corian.',
+    cover: '/images/projects/marble-bathroom-vanity-polishing-dubai.jpg',
     beforeAfter: [
       GREY_VANITY_PAIR,
       COFFEE_TABLE_PAIR,

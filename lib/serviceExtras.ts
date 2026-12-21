@@ -107,13 +107,11 @@ export const SERVICE_EXTRAS: Record<string, ExtraSection[]> = {
       eyebrow: 'Stone types',
       h2: 'Marble and natural stone we polish',
       body: [
-        'Every stone behaves differently, so we choose the pads and treatment after seeing yours. We work on Carrara, Botticino, Crema Marfil, Calacatta, Emperador, onyx, travertine and limestone. Soft or veined marbles need a gentler sequence than a dense stone, and dark marbles show every mark, so the final polishing steps matter more.',
       ],
       links: [
         { label: 'Crema Marfil polishing', href: '/services/crema-marfil-polishing-dubai' },
         { label: 'Calacatta polishing', href: '/services/calacatta-marble-polishing-dubai' },
         { label: 'Emperador polishing', href: '/services/emperador-marble-polishing-dubai' },
-        { label: 'Onyx polishing', href: '/services/onyx-marble-polishing-dubai' },
         { label: 'Travertine polishing', href: '/services/travertine-polishing-dubai' },
         { label: 'Tile polishing', href: '/services/tile-polishing-dubai' },
         { label: 'Limestone polishing', href: '/services/limestone-polishing-dubai' },
@@ -365,7 +363,6 @@ export const SERVICE_EXTRAS: Record<string, ExtraSection[]> = {
       items: [
         { t: 'Marble and limestone', d: 'Soft and porous, so they take sealer well. Sealing helps with oil and water stains. It does not stop etching from acids such as juice or vinegar.' },
         { t: 'Granite', d: 'Denser, but many granites still absorb oil. Light granites usually need sealing. Some dark granites are so dense that sealer does not soak in.' },
-        { t: 'Travertine and onyx', d: 'Travertine has open holes that are filled before sealing. Onyx is delicate and gets a gentle sealer chosen after we see it.' },
       ],
     },
     {
@@ -1205,47 +1202,6 @@ export const SERVICE_EXTRAS: Record<string, ExtraSection[]> = {
         { t: 'Will polishing darken the stone?', d: 'It usually brings back the deeper brown you lost to wear. A colour-enhancing sealer can deepen it further if you want that.' },
       ],
       links: [{ label: 'Why Emperador shows every mark', href: '/blog/emperador-marble-care' }],
-    },
-  ],
-  'onyx-marble-polishing-dubai': [
-    {
-      eyebrow: 'The stone',
-      h2: 'What makes onyx different from marble',
-      body: [
-        'Onyx is a translucent, banded stone. People use it for backlit walls, vanity tops, reception counters and feature panels because light passes through it. It is softer and more brittle than most marble, so it scratches and cracks more easily.',
-        'Many onyx slabs have a resin layer or a mesh backing to hold them together. That changes what we can do, because too much heat or pressure can damage the resin. We inspect each piece and agree a plan before any machine touches it.',
-      ],
-    },
-    {
-      eyebrow: 'Signs',
-      h2: 'Problems we see on onyx',
-      items: [
-        { t: 'Cloudy surface', d: 'Acidic cleaners and water leave a white haze that dims the glow.' },
-        { t: 'Fine scratches', d: 'Even a soft cloth with grit on it can mark a polished slab.' },
-        { t: 'Uneven light', d: 'On a backlit wall, wear and residue show up as dark or dull areas.' },
-        { t: 'Small cracks', d: 'Natural fissures can open over time and collect dirt.' },
-      ],
-    },
-    {
-      eyebrow: 'Our process',
-      h2: 'How we polish onyx',
-      numbered: true,
-      items: [
-        { t: 'Inspect the piece', d: 'We check the backing, cracks and finish, and tell you the risks before we start.' },
-        { t: 'Fill and stabilise', d: 'We fill fissures with resin where the stone needs it.' },
-        { t: 'Use fine abrasives only', d: 'We start at a fine grit and work by hand on delicate areas.' },
-        { t: 'Protect the finish', d: 'We apply a suitable sealer and explain how to clean the stone.' },
-      ],
-    },
-    {
-      eyebrow: 'Questions',
-      h2: 'Onyx polishing questions',
-      items: [
-        { t: 'Can you polish a backlit onyx wall?', d: 'Yes, in most cases. We check the fixing and the lighting first, and protect the area around it.' },
-        { t: 'Can all scratches come out?', d: 'Light scratches usually can. Deep damage may stay visible, and we tell you that at the inspection.' },
-        { t: 'Which cleaner is safe for onyx?', d: 'Use a soft cloth and a pH-neutral stone cleaner. Avoid vinegar, lemon and bathroom sprays.' },
-      ],
-      links: [{ label: 'Onyx care at home', href: '/blog/onyx-care-guide' }],
     },
   ],
   'quartz-polishing': [
